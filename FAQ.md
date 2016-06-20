@@ -1,12 +1,13 @@
 **EasyPHP Devserver FAQ**
 
 # Unable to load dynamic library '...whatever.dll'
-Generally this error means that the library requires other libraries (called *dependencies*) that are missing.
+Generally this error means that the library you want to activate requires other libraries (called *dependencies*) that are missing.
 
-So in order to make your library work, you have one of the following solutions depending of the library:
-* put the dependency library file in your PHP _ext/_ folder and activate it through the php.ini file
-* add the path to the folder where the dependency library files are located to the _PATH_ environment variables
+The official PHP documentation provide [a list of the most common libraries and the list of their dependencies](http://ca1.php.net/manual/en/install.windows.extensions.php#install.windows.extensions.overview).
 
-The choice between these two options depends of the library you want to activate. Refer to the PHP documentation, where you could find [a table that describes some of the extensions available and required additional dlls](http://ca1.php.net/manual/en/install.windows.extensions.php#install.windows.extensions.overview).
+So in order to make your library work:
 
-In order to make EasyPHP aware of the changes you eventually made in the _Path_ environment variables, you have to restart it (and not only restart the Apache server).
+1. you first have to check if the required dependencies are present in any folder of your system. Fortunately, EasyPHP provide most of them in each PHP folder. For example, the CURL library requires the libeay32 and ssleay32 dependencies (libeay32.dll and ssleay32.dll).
+2. then you have to make Windows aware of these dependencies by adding the path to the folder that contains them (the PHP folder) to the _Path_ environment variable.
+3. finally restart EasyPHP (and not just Apache) in order to take into account the previous changes.
+4. [optional] if you were using PHP in a console (PHP-CLI) and the console is still open, you have to close it and open a new one for the same reasons as step 3.
