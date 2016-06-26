@@ -11,4 +11,4 @@ So in order to make your library work, you have to:
 2. make Windows aware of these dependencies by adding the path to the folder that contains them (the PHP folder) to the _Path_ environment variable.
 3. restart EasyPHP (and not just Apache) in order to take into account step 2.
 
-Note: if you were using PHP in a console (PHP-CLI) and the console is still open, you have to close it and open a new one in order to take into account step 2.
+Note: if you are using PHP in a console (PHP-CLI) and the console is still open, you have to close it and open a new one in order to take into account step 2.
