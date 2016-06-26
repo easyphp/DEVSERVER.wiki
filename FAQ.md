@@ -7,7 +7,7 @@ The official PHP documentation provide [a list of the most common libraries and 
 
 So in order to make your library work, you have to:
 
-1. check if the required dependencies are present in any folder of your system. Fortunately, EasyPHP provide most of them in each PHP folder. For example, the CURL library requires the libeay32 and ssleay32 dependencies (libeay32.dll and ssleay32.dll).
+1. check if the required dependencies are present in any folder of your system. Fortunately, EasyPHP provide most of them in each PHP folder. For example, the CURL library requires the _libeay32_ and _ssleay32_ dependencies (_libeay32.dll_ and _ssleay32.dll_).
 2. make Windows aware of these dependencies by adding the path to the folder that contains them (the PHP folder) to the _Path_ environment variable.
 3. restart EasyPHP (and not just Apache) in order to take into account step 2.
 
