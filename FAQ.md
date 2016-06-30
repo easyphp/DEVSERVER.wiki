@@ -1,5 +1,17 @@
 **EasyPHP Devserver FAQ**
 
+# System Error : "The program can't start because MSVCR1xx.dll/MSVCP1xx.dll/VCRUNTIME1xx.dll is missing from your computer. Try reinstalling the program to fix this problem"
+
+
+Those dll are needed for applications built with Microsoft Visual Studio, like PHP and Apache. This error appears when the proper Microsoft Visual C++ Redistributable is not already installed on your system. The redistributable can easily be downloaded and installed (see below).
+
+The VC14 builds require to have the Visual C++ Redistributable for Visual Studio 2015 [x86 or x64](http://www.microsoft.com/en-us/download/details.aspx?id=48145) installed
+
+The VC11 builds require to have the Visual C++ Redistributable for Visual Studio 2012 [x86 or x64](http://www.microsoft.com/en-us/download/details.aspx?id=30679) installed
+
+The VC9 builds require you to have the Visual C++ Redistributable for Visual Studio 2008 SP1 [x86 or x64](http://www.microsoft.com/en-us/download/details.aspx?id=5582) installed
+
+
 # Unable to load dynamic library '...whatever.dll'
 Generally this error means that the library you want to activate requires other libraries (called *dependencies*) that are missing.
 
