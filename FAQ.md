@@ -1,5 +1,9 @@
 **EasyPHP Devserver FAQ**
 
+# Does Devserver contain virus ?
+
+Of course not! Not convinced ? You can check the test analysis on [Virus Total](https://www.virustotal.com/en/file/85182499c8ddd3696a4dc77d9c4d88d59eec1f650a976a287b263113370e4b98/analysis/1493221133/). 
+
 # System Error : "The program can't start because MSVCR1xx.dll/MSVCP1xx.dll/VCRUNTIME1xx.dll is missing from your computer. Try reinstalling the program to fix this problem"
 
 
